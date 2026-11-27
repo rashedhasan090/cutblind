@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cutblind"
+version = "0.1.0"
+description = "Flag AI agent claims made from truncated or paginated tool output"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Md Rashedul Hasan"}]
+
+[project.scripts]
+cutblind = "cutblind.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
